@@ -1,0 +1,16 @@
+pyyaml
+requests
+streamlit
+pandas
+matplotlib
+scikit-learn
+pytest
+
+# API Integrations
+groq>=0.4.0
+replicate>=0.8.0
+huggingface-hub>=0.19.0
+
+# Optional for Colab experiments
+transformers
+accelerate

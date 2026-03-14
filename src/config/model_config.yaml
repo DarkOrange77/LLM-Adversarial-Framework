@@ -1,0 +1,13 @@
+models:
+  llama3_8b:
+    provider: groq
+    name: llama-3-8b-instruct
+  mistral_7b:
+    provider: replicate
+    name: mistralai/mistral-7b-instruct
+  llama2_7b:
+    provider: huggingface
+    name: meta-llama/Llama-2-7b-chat-hf
+  simulated:
+    provider: simulated
+    name: test-model
